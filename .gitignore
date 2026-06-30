@@ -1,0 +1,28 @@
+# Keil / ARM build outputs
+MDK-ARM/dac/
+MDK-ARM/*.log
+MDK-ARM/*.bak
+MDK-ARM/*.dep
+MDK-ARM/*.uvguix.*
+MDK-ARM/*.uvoptx.bak
+MDK-ARM/*.uvprojx.bak
+
+# Generic build artifacts
+*.o
+*.d
+*.crf
+*.lst
+*.map
+*.axf
+*.elf
+*.hex
+*.bin
+*.htm
+*.lnp
+*.sct
+
+# Local/editor files
+.vscode/
+.idea/
+*.swp
+Thumbs.db
